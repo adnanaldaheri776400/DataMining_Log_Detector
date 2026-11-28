@@ -20,8 +20,8 @@ add_executable(log_detector src/main.cpp)
 target_link_libraries(log_detector PRIVATE detector_lib)
 
 enable_testing()
-add_executable(run_tests tests/test_detectors.cpp)
-target_link_libraries(run_tests PRIVATE detector_lib GTest::gtest_main)
+add_executable(detector_tests tests/test_detectors.cpp)
+target_link_libraries(detector_tests PRIVATE detector_lib GTest::gtest_main)
 
 include(GoogleTest)
-gtest_discover_tests(run_tests)
+gtest_discover_tests(detector_tests)

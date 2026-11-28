@@ -1,3 +1,7 @@
+/**
+ * @file main.cpp
+ * @brief Command-line entry point for the log anomaly detector.
+ */
 #include "AnomalyDetector.hpp"
 #include <iostream>
 #include <fstream>
